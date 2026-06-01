@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Dark background -->
+  <rect width="64" height="64" rx="12" fill="#07090f"/>
+  <!-- Outer glow ring -->
+  <rect x="2" y="2" width="60" height="60" rx="10" stroke="#00d2dc" stroke-width="1.5" stroke-opacity="0.4"/>
+  <!-- D letter stylized -->
+  <path d="M14 16 L14 48 L30 48 C42 48 50 41 50 32 C50 23 42 16 30 16 Z" 
+        fill="none" stroke="#00d2dc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Inner fill accent -->
+  <path d="M20 22 L20 42 L29 42 C38 42 44 37.5 44 32 C44 26.5 38 22 29 22 Z" 
+        fill="#00d2dc" fill-opacity="0.12"/>
+  <!-- Accent dot -->
+  <circle cx="50" cy="14" r="5" fill="#00d2dc"/>
+  <circle cx="50" cy="14" r="3" fill="#07090f"/>
+</svg>

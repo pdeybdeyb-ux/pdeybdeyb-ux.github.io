@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dave Cordova Pornel — IT Professional</title>
+  <link rel="icon" type="image/svg+xml" href="asset/favicon.svg" />
+  <link rel="stylesheet" href="source/style.css" />
+  <!-- Google Fonts: Space Grotesk (display) + Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <nav id="navbar" aria-label="Primary Navigation">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="Home" data-text="DCP.">DCP<span class="logo-dot">.</span></a>
+      <ul class="nav-links" role="list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#creations">Creations</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+      <!-- Mobile hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile drawer -->
+    <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true">
+      <ul role="list">
+        <li><a href="#about" class="mobile-link">About</a></li>
+        <li><a href="#experience" class="mobile-link">Experience</a></li>
+        <li><a href="#education" class="mobile-link">Education</a></li>
+        <li><a href="#skills" class="mobile-link">Skills</a></li>
+        <li><a href="#creations" class="mobile-link">Creations</a></li>
+        <li><a href="#contact" class="mobile-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="hero" aria-label="Introduction">
+    <!-- Decorative background grid -->
+    <div class="hero-grid" aria-hidden="true"></div>
+    <!-- Floating orbs -->
+    <div class="orb orb-1" aria-hidden="true"></div>
+    <div class="orb orb-2" aria-hidden="true"></div>
+
+    <div class="hero-content hero-content-centered">
+      <!-- Full-width: Text content only -->
+      <div class="hero-text hero-text-centered">
+        <p class="hero-eyebrow reveal-text">IT Professional &amp; Web Developer</p>
+        <h1 class="hero-name">
+          <span class="line" data-text="Dave Cordova">Dave Cordova</span>
+          <span class="line accent-line" data-text="Pornel">Pornel</span>
+        </h1>
+        <div class="hero-title-wrap">
+          <span class="hero-title-prefix">—&nbsp;</span>
+          <span id="typed-title" class="hero-typed" aria-live="polite"></span>
+          <span class="cursor" aria-hidden="true">|</span>
+        </div>
+        <p class="hero-sub reveal-text">
+          Specializing in web development design using AI, IT support, and systems administration. Focused on building reliable solutions and delivering measurable results.
+        </p>
+        <div class="hero-actions">
+          <a href="#experience" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+        </div>
+        <!-- Scroll indicator -->
+        <div class="scroll-indicator" aria-hidden="true">
+          <span class="scroll-line"></span>
+          <span class="scroll-label"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about" class="section about-premium" aria-labelledby="about-heading">
+    <!-- Decorative background elements -->
+    <div class="about-bg-grid" aria-hidden="true"></div>
+    <div class="about-bg-orb about-bg-orb-1" aria-hidden="true"></div>
+    <div class="about-bg-orb about-bg-orb-2" aria-hidden="true"></div>
+
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" data-text="01 / About">01 / About</span>
+        <h2 id="about-heading" class="section-title">Who I Am</h2>
+      </div>
+
+      <!-- Premium about layout: full-width narrative + stats row -->
+      <div class="about-premium-layout">
+
+        <!-- Top: Wide narrative block -->
+        <div class="about-narrative reveal">
+          <!-- Decorative terminal-style header -->
+          <div class="about-terminal-bar" aria-hidden="true">
+            <span class="abt-dot abt-dot-r"></span>
+            <span class="abt-dot abt-dot-y"></span>
+            <span class="abt-dot abt-dot-g"></span>
+            <span class="abt-terminal-label">profile.init</span>
+          </div>
+
+          <div class="about-narrative-body">
+            <!-- Left: Main bio text -->
+            <div class="about-bio">
+              <p class="about-lead">
+                An IT graduate of Cavite State University with hands-on experience in web development, technical support, and administrative operations — building systems before the diploma, and continuing to do so well beyond it.
+              </p>
+              <p class="about-body">
+                Proficient in HTML, CSS, JavaScript, PHP, and Adobe Photoshop, with additional experience in leveraging AI-assisted development tools to improve efficiency and output quality. Over a year of data entry and administrative work has reinforced a disciplined, detail-oriented approach to every task.
+              </p>
+              <p class="about-body">
+                Seeking a collaborative environment where technical contributions are valued — bringing a strong capacity to learn quickly, adapt to evolving requirements, and engage transparently with both challenges and knowledge gaps.
+              </p>
+
+              <!-- Meta badges row -->
+              <ul class="about-badges" aria-label="Personal details">
+                <li class="about-badge-item">
+                  <span class="about-badge-icon" aria-hidden="true">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                  </span>
+                  BS Information Technology
+                </li>
+                <li class="about-badge-item">
+                  <a href="https://github.com/pdeybdeyb" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:0.4rem;color:inherit;text-decoration:none;">
+                    <span class="about-badge-icon" aria-hidden="true">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                    </span>
+                    github.com/pdeybdeyb
+                  </a>
+                </li>
+                <li class="about-badge-item about-badge-available">
+                  <span class="about-badge-dot" aria-hidden="true"></span>
+                  Open to Opportunities
+                </li>
+              </ul>
+            </div>
+
+            <!-- Right: Large stat tower -->
+            <div class="about-stat-tower">
+              <div class="about-stat-block">
+                <span class="stat-number" data-target="3">3+</span>
+                <span class="stat-label">Years<br>Experience</span>
+                <div class="stat-bar-track"><div class="stat-bar-fill" style="--fill-pct: 60%"></div></div>
+              </div>
+              <div class="about-stat-sep" aria-hidden="true"></div>
+              <div class="about-stat-block">
+                <span class="stat-number" data-target="10">10+</span>
+                <span class="stat-label">Core<br>Skills</span>
+                <div class="stat-bar-track"><div class="stat-bar-fill" style="--fill-pct: 80%"></div></div>
+              </div>
+              <div class="about-stat-sep" aria-hidden="true"></div>
+              <div class="about-stat-block">
+                <span class="stat-number" data-target="2">2</span>
+                <span class="stat-label">Roles<br>Held</span>
+                <div class="stat-bar-track"><div class="stat-bar-fill" style="--fill-pct: 40%"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom: Three feature cards row -->
+        <div class="about-feature-row">
+          <div class="about-feature-card reveal" aria-label="Craft">
+            <div class="afc-icon-wrap" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <div class="afc-content">
+              <h3 class="afc-title">Web Development</h3>
+              <p class="afc-desc">Experienced in building and maintaining web solutions using HTML, CSS, JavaScript, and PHP — from ground-up development to debugging and optimization, augmented by modern AI-assisted tooling.</p>
+            </div>
+            <div class="afc-line" aria-hidden="true"></div>
+          </div>
+
+          <div class="about-feature-card reveal" aria-label="Systems">
+            <div class="afc-icon-wrap" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <div class="afc-content">
+              <h3 class="afc-title">IT Support &amp; Systems</h3>
+              <p class="afc-desc">Skilled in end-user technical support, hardware configuration, and network troubleshooting — consistently resolving issues efficiently and communicating solutions clearly across technical and non-technical stakeholders.</p>
+            </div>
+            <div class="afc-line" aria-hidden="true"></div>
+          </div>
+
+          <div class="about-feature-card reveal" aria-label="Data">
+            <div class="afc-icon-wrap" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+            </div>
+            <div class="afc-content">
+              <h3 class="afc-title">Data &amp; Administration</h3>
+              <p class="afc-desc">Over a year of professional experience in data encoding, records management, and administrative operations — developing a rigorous, accuracy-focused workflow and a strong eye for inconsistencies.</p>
+            </div>
+            <div class="afc-line" aria-hidden="true"></div>
+          </div>
+        </div>
+
+      </div><!-- /.about-premium-layout -->
+    </div>
+  </section>
+
+  <!-- ===================== EXPERIENCE ===================== -->
+  <section id="experience" class="section section-alt exp-premium" aria-labelledby="exp-heading">
+
+    <!-- Decorative background -->
+    <div class="exp-bg-grid" aria-hidden="true"></div>
+    <div class="exp-bg-orb exp-bg-orb-1" aria-hidden="true"></div>
+    <div class="exp-bg-orb exp-bg-orb-2" aria-hidden="true"></div>
+
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" data-text="02 / Experience">02 / Experience</span>
+        <h2 id="exp-heading" class="section-title">Work History</h2>
+      </div>
+
+      <!-- Premium Timeline -->
+      <div class="exp-timeline">
+
+        <!-- Vertical spine -->
+        <div class="exp-spine" aria-hidden="true">
+          <div class="exp-spine-line"></div>
+          <div class="exp-spine-scan"></div>
+        </div>
+
+        <!-- ── Job 1: IT Assistant ── -->
+        <article class="exp-item reveal" aria-label="IT Assistant role">
+
+          <!-- Node -->
+          <div class="exp-node" aria-hidden="true">
+            <div class="exp-node-ring exp-node-ring-outer"></div>
+            <div class="exp-node-ring exp-node-ring-inner"></div>
+            <div class="exp-node-dot"></div>
+            <div class="exp-node-pulse" aria-hidden="true"></div>
+          </div>
+
+          <!-- Card -->
+          <div class="exp-card exp-card-primary">
+
+            <!-- Glitch corner brackets -->
+            <div class="exc-corner exc-tl" aria-hidden="true"></div>
+            <div class="exc-corner exc-tr" aria-hidden="true"></div>
+            <div class="exc-corner exc-bl" aria-hidden="true"></div>
+            <div class="exc-corner exc-br" aria-hidden="true"></div>
+
+            <!-- Scanline layer -->
+            <div class="exc-scanlines" aria-hidden="true"></div>
+
+            <!-- Top accent beam -->
+            <div class="exc-beam exc-beam-primary" aria-hidden="true"></div>
+
+            <!-- Card header -->
+            <div class="exc-header">
+              <div class="exc-header-left">
+                <div class="exc-icon-wrap exc-icon-primary" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                </div>
+                <div class="exc-title-block">
+                  <span class="exc-role-type">Technical Role</span>
+                  <h3 class="exc-job-title">IT Assistant</h3>
+                  <p class="exc-company">
+                    <span class="exc-company-dot" aria-hidden="true"></span>
+                    Technical Operations
+                  </p>
+                </div>
+              </div>
+              <div class="exc-header-right">
+                <div class="exc-date-block">
+                  <span class="exc-date">Feb 2026 — Present</span>
+                  <span class="exc-status exc-status-active">
+                    <span class="exc-status-pulse" aria-hidden="true"></span>
+                    Current
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Divider with scan line -->
+            <div class="exc-divider" aria-hidden="true">
+              <div class="exc-divider-line"></div>
+              <div class="exc-divider-scan"></div>
+            </div>
+
+            <!-- Responsibilities -->
+            <ul class="exc-bullets" aria-label="Responsibilities">
+              <li>
+                <span class="exc-bullet-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </span>
+                Developed and maintained web systems using HTML, CSS, JavaScript, and PHP, incorporating AI-assisted development tools to improve delivery speed and code quality.
+              </li>
+              <li>
+                <span class="exc-bullet-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </span>
+                Provided comprehensive technical support to staff — covering hardware, software, and network issues — serving as the primary point of contact for IT-related concerns.
+              </li>
+              <li>
+                <span class="exc-bullet-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </span>
+                Configured and deployed new workstations and peripherals, including full hardware setup and software provisioning.
+              </li>
+              <li>
+                <span class="exc-bullet-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </span>
+                Maintained accurate IT inventory records to ensure full asset accountability and traceability.
+              </li>
+            </ul>
+
+            <!-- Footer: tags + duration -->
+            <div class="exc-footer">
+              <div class="exc-tags">
+                <span class="exc-tag exc-tag-accent">HTML/CSS</span>
+                <span class="exc-tag exc-tag-accent">JavaScript</span>
+                <span class="exc-tag exc-tag-accent">PHP</span>
+                <span class="exc-tag">IT Support</span>
+                <span class="exc-tag">Networking</span>
+              </div>
+              <div class="exc-duration">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                Ongoing
+              </div>
+            </div>
+
+          </div><!-- /.exp-card -->
+        </article>
+
+        <!-- Connector arrow -->
+        <div class="exp-connector" aria-hidden="true">
+          <div class="exp-connector-line"></div>
+          <div class="exp-connector-arrow">
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m5 12 7 7 7-7"/></svg>
+          </div>
+        </div>
+
+        <!-- ── Job 2: Encoder / Office Staff ── -->
+        <article class="exp-item reveal" aria-label="Encoder / Office Staff role">
+
+          <!-- Node -->
+          <div class="exp-node" aria-hidden="true">
+            <div class="exp-node-ring exp-node-ring-outer"></div>
+            <div class="exp-node-ring exp-node-ring-inner"></div>
+            <div class="exp-node-dot exp-node-dot-dim"></div>
+          </div>
+
+          <!-- Card -->
+          <div class="exp-card exp-card-secondary">
+
+            <!-- Glitch corner brackets -->
+            <div class="exc-corner exc-tl" aria-hidden="true"></div>
+            <div class="exc-corner exc-tr" aria-hidden="true"></div>
+            <div class="exc-corner exc-bl" aria-hidden="true"></div>
+            <div class="exc-corner exc-br" aria-hidden="true"></div>
+
+            <!-- Scanline layer -->
+            <div class="exc-scanlines" aria-hidden="true"></div>
+
+            <!-- Top accent beam -->
+            <div class="exc-beam exc-beam-secondary" aria-hidden="true"></div>
+
+            <!-- Card header -->
+            <div class="exc-header">
+              <div class="exc-header-left">
+                <div class="exc-icon-wrap exc-icon-secondary" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+                </div>
+                <div class="exc-title-block">
+                  <span class="exc-role-type">Administrative Role</span>
+                  <h3 class="exc-job-title">Encoder / Office Staff</h3>
+                  <p class="exc-company">
+                    <span class="exc-company-dot exc-company-dot-dim" aria-hidden="true"></span>
+                    Administrative Operations
+                  </p>
+                </div>
+              </div>
+              <div class="exc-header-right">
+                <div class="exc-date-block">
+                  <span class="exc-date">Nov 2023 — Feb 2026</span>
+                  <span class="exc-status exc-status-past">Completed</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Divider -->
+            <div class="exc-divider" aria-hidden="true">
+              <div class="exc-divider-line"></div>
+              <div class="exc-divider-scan"></div>
+            </div>
+
+            <!-- Responsibilities -->
+            <ul class="exc-bullets" aria-label="Responsibilities">
+              <li>
+                <span class="exc-bullet-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </span>
+                Managed and performed daily data backups and file organization, ensuring data integrity and availability across all operational records.
+              </li>
+              <li>
+                <span class="exc-bullet-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </span>
+                Conducted systematic quality checks on all processed data — identifying and correcting errors, duplicates, and inconsistencies before submission.
+              </li>
+              <li>
+                <span class="exc-bullet-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </span>
+                Maintained real-time logs tracking task progress and completion status to support team transparency and workflow continuity.
+              </li>
+              <li>
+                <span class="exc-bullet-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </span>
+                Managed front-desk responsibilities including phone handling, document printing, and general office coordination.
+              </li>
+              <li>
+                <span class="exc-bullet-icon" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </span>
+                Reported critical data discrepancies directly to management to ensure prompt corrective action and minimize operational impact.
+              </li>
+            </ul>
+
+            <!-- Footer -->
+            <div class="exc-footer">
+              <div class="exc-tags">
+                <span class="exc-tag exc-tag-accent">Data Entry</span>
+                <span class="exc-tag exc-tag-accent">File Management</span>
+                <span class="exc-tag">Reporting</span>
+                <span class="exc-tag">Admin Ops</span>
+              </div>
+              <div class="exc-duration">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                2 yrs 3 mos
+              </div>
+            </div>
+
+          </div><!-- /.exp-card -->
+        </article>
+
+      </div><!-- /.exp-timeline -->
+    </div>
+  </section>
+
+  <!-- ===================== EDUCATION ===================== -->
+  <section id="education" class="section edu-premium" aria-labelledby="edu-heading">
+
+    <!-- Decorative background -->
+    <div class="edu-bg-grid" aria-hidden="true"></div>
+    <div class="edu-bg-orb edu-bg-orb-1" aria-hidden="true"></div>
+    <div class="edu-bg-orb edu-bg-orb-2" aria-hidden="true"></div>
+
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" data-text="03 / Education">03 / Education</span>
+        <h2 id="edu-heading" class="section-title">Academic Background</h2>
+      </div>
+
+      <!-- Full-width timeline layout -->
+      <div class="edu-premium-layout">
+
+        <!-- Vertical timeline spine -->
+        <div class="edu-spine" aria-hidden="true">
+          <div class="edu-spine-line"></div>
+          <div class="edu-spine-scan"></div>
+        </div>
+
+        <!-- Entry 1: BS Degree -->
+        <article class="edu-entry reveal" aria-label="Bachelor's degree">
+
+          <!-- Timeline node -->
+          <div class="edu-node" aria-hidden="true">
+            <div class="edu-node-ring edu-node-ring-outer"></div>
+            <div class="edu-node-ring edu-node-ring-inner"></div>
+            <div class="edu-node-dot"></div>
+          </div>
+
+          <!-- Main card -->
+          <div class="edu-premium-card edu-primary-card">
+
+            <!-- Glitch corner accents -->
+            <div class="epc-corner epc-tl" aria-hidden="true"></div>
+            <div class="epc-corner epc-tr" aria-hidden="true"></div>
+            <div class="epc-corner epc-bl" aria-hidden="true"></div>
+            <div class="epc-corner epc-br" aria-hidden="true"></div>
+
+            <!-- Scanline overlay -->
+            <div class="epc-scanlines" aria-hidden="true"></div>
+
+            <!-- Card header row -->
+            <div class="epc-header">
+              <div class="epc-icon-wrap" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              </div>
+              <div class="epc-header-text">
+                <span class="epc-type-label">Higher Education</span>
+                <div class="epc-year-badge">
+                  <span class="epc-year-dot" aria-hidden="true"></span>
+                  2019 — 2023
+                </div>
+              </div>
+              <div class="epc-status-badge epc-status-completed">
+                <span class="epc-status-icon" aria-hidden="true">✓</span>
+                Completed
+              </div>
+            </div>
+
+            <!-- Divider -->
+            <div class="epc-divider" aria-hidden="true">
+              <div class="epc-divider-line"></div>
+              <div class="epc-divider-scan"></div>
+            </div>
+
+            <!-- Degree info -->
+            <div class="epc-body">
+              <div class="epc-degree-wrap">
+                <h3 class="epc-degree">Bachelor of Science in<br><span class="epc-degree-accent">Information Technology</span></h3>
+                <p class="epc-school">
+                  <span class="epc-school-icon" aria-hidden="true">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                  </span>
+                  Cavite State University, Imus Campus
+                </p>
+              </div>
+
+              <!-- Highlights / modules -->
+              <ul class="epc-highlights" aria-label="Key subjects">
+                <li class="epc-highlight-item">
+                  <span class="epc-hi-dot" aria-hidden="true"></span>
+                  Web Systems &amp; Technologies
+                </li>
+                <li class="epc-highlight-item">
+                  <span class="epc-hi-dot" aria-hidden="true"></span>
+                  Systems Analysis &amp; Design
+                </li>
+                <li class="epc-highlight-item">
+                  <span class="epc-hi-dot" aria-hidden="true"></span>
+                  Database Management
+                </li>
+                <li class="epc-highlight-item">
+                  <span class="epc-hi-dot" aria-hidden="true"></span>
+                  Thesis: VECTRACK — Android + Arduino vehicle tracker for Earl's Car Rental
+                </li>
+              </ul>
+            </div>
+
+            <!-- Footer row: degree tag -->
+            <div class="epc-footer">
+              <span class="epc-degree-tag">BS Degree</span>
+              <span class="epc-duration">4 Years</span>
+            </div>
+
+          </div><!-- /.edu-premium-card -->
+        </article>
+
+        <!-- Connector between entries -->
+        <div class="edu-connector" aria-hidden="true">
+          <div class="edu-connector-line"></div>
+          <div class="edu-connector-arrow">
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m5 12 7 7 7-7"/></svg>
+          </div>
+        </div>
+
+        <!-- Entry 2: ICT Track -->
+        <article class="edu-entry reveal" aria-label="Vocational qualification">
+
+          <div class="edu-node edu-node-secondary" aria-hidden="true">
+            <div class="edu-node-ring edu-node-ring-outer edu-node-ring-sec"></div>
+            <div class="edu-node-ring edu-node-ring-inner edu-node-ring-sec-i"></div>
+            <div class="edu-node-dot edu-node-dot-sec"></div>
+          </div>
+
+          <div class="edu-premium-card edu-secondary-card">
+
+            <div class="epc-corner epc-tl epc-corner-sec" aria-hidden="true"></div>
+            <div class="epc-corner epc-tr epc-corner-sec" aria-hidden="true"></div>
+            <div class="epc-corner epc-bl epc-corner-sec" aria-hidden="true"></div>
+            <div class="epc-corner epc-br epc-corner-sec" aria-hidden="true"></div>
+            <div class="epc-scanlines" aria-hidden="true"></div>
+
+            <div class="epc-header">
+              <div class="epc-icon-wrap epc-icon-sec" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.9 4.9a10 10 0 0 1 14.14 0M7.76 7.76a6 6 0 0 1 8.48 0M10.6 10.6a2 2 0 0 1 2.83 0"/><circle cx="12" cy="20" r="1" fill="currentColor"/><line x1="12" y1="13" x2="12" y2="19"/></svg>
+              </div>
+              <div class="epc-header-text">
+                <span class="epc-type-label epc-type-sec">Technical-Vocational</span>
+                <div class="epc-year-badge epc-year-sec">
+                  <span class="epc-year-dot epc-year-dot-sec" aria-hidden="true"></span>
+                  2017 — 2019
+                </div>
+              </div>
+              <div class="epc-status-badge epc-status-completed epc-status-sec">
+                <span class="epc-status-icon" aria-hidden="true">✓</span>
+                Completed
+              </div>
+            </div>
+
+            <div class="epc-divider" aria-hidden="true">
+              <div class="epc-divider-line epc-divider-sec"></div>
+              <div class="epc-divider-scan epc-divider-scan-sec"></div>
+            </div>
+
+            <div class="epc-body">
+              <div class="epc-degree-wrap">
+                <h3 class="epc-degree">Information and<br><span class="epc-degree-accent epc-degree-accent-sec">Communication Technology</span></h3>
+                <p class="epc-school">
+                  <span class="epc-school-icon" aria-hidden="true">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                  </span>
+                  ACTEC, Bacoor Campus
+                </p>
+              </div>
+
+              <ul class="epc-highlights" aria-label="Key subjects">
+                <li class="epc-highlight-item epc-hi-sec">
+                  <span class="epc-hi-dot epc-hi-dot-sec" aria-hidden="true"></span>
+                  Computer Hardware Servicing
+                </li>
+                <li class="epc-highlight-item epc-hi-sec">
+                  <span class="epc-hi-dot epc-hi-dot-sec" aria-hidden="true"></span>
+                  Programming Fundamentals
+                </li>
+                <li class="epc-highlight-item epc-hi-sec">
+                  <span class="epc-hi-dot epc-hi-dot-sec" aria-hidden="true"></span>
+                  Network Infrastructure
+                </li>
+                <li class="epc-highlight-item epc-hi-sec">
+                  <span class="epc-hi-dot epc-hi-dot-sec" aria-hidden="true"></span>
+                  ICT Fundamentals &amp; Digital Literacy
+                </li>
+              </ul>
+            </div>
+
+            <div class="epc-footer">
+              <span class="epc-degree-tag epc-degree-tag-sec">ICT Track</span>
+              <span class="epc-duration epc-duration-sec">2 Years</span>
+            </div>
+
+          </div>
+        </article>
+
+      </div><!-- /.edu-premium-layout -->
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section id="skills" class="section section-alt skills-premium" aria-labelledby="skills-heading">
+    <!-- Background accent lines -->
+    <div class="skills-bg-lines" aria-hidden="true">
+      <div class="sbl sbl-1"></div>
+      <div class="sbl sbl-2"></div>
+      <div class="sbl sbl-3"></div>
+    </div>
+
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" data-text="04 / Skills">04 / Skills</span>
+        <h2 id="skills-heading" class="section-title">Core Competencies</h2>
+      </div>
+
+      <!-- Premium skills: two large panel cards side by side -->
+      <div class="skills-premium-grid">
+
+        <!-- Technical Skills Panel -->
+        <div class="skills-panel reveal" data-panel="tech">
+          <!-- Panel header with glitch label -->
+          <div class="skills-panel-header">
+            <div class="skills-panel-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg>
+            </div>
+            <div>
+              <h3 class="skills-panel-title">Technical</h3>
+              <span class="skills-panel-sub">Hard skills &amp; tools</span>
+            </div>
+            <span class="skills-panel-count">08</span>
+          </div>
+
+          <!-- Divider with scan line -->
+          <div class="skills-panel-divider" aria-hidden="true">
+            <div class="spd-line"></div>
+            <div class="spd-scan"></div>
+          </div>
+
+          <!-- Skill rows with level indicators -->
+          <ul class="skills-row-list" role="list" aria-label="Technical skills">
+            <li class="skill-row" role="listitem">
+              <span class="skill-row-name">HTML</span>
+              <div class="skill-row-track" aria-label="Proficiency: Expert">
+                <div class="skill-row-fill" style="--level: 95%"></div>
+              </div>
+              <span class="skill-row-tag">Expert</span>
+            </li>
+            <li class="skill-row" role="listitem">
+              <span class="skill-row-name">CSS</span>
+              <div class="skill-row-track" aria-label="Proficiency: Expert">
+                <div class="skill-row-fill" style="--level: 92%"></div>
+              </div>
+              <span class="skill-row-tag">Expert</span>
+            </li>
+            <li class="skill-row" role="listitem">
+              <span class="skill-row-name">JavaScript</span>
+              <div class="skill-row-track" aria-label="Proficiency: Advanced">
+                <div class="skill-row-fill" style="--level: 78%"></div>
+              </div>
+              <span class="skill-row-tag">Advanced</span>
+            </li>
+            <li class="skill-row" role="listitem">
+              <span class="skill-row-name">PHP</span>
+              <div class="skill-row-track" aria-label="Proficiency: Intermediate">
+                <div class="skill-row-fill" style="--level: 65%"></div>
+              </div>
+              <span class="skill-row-tag">Intermediate</span>
+            </li>
+            <li class="skill-row" role="listitem">
+              <span class="skill-row-name">Adobe Photoshop</span>
+              <div class="skill-row-track" aria-label="Proficiency: Advanced">
+                <div class="skill-row-fill" style="--level: 75%"></div>
+              </div>
+              <span class="skill-row-tag">Advanced</span>
+            </li>
+            <li class="skill-row" role="listitem">
+              <span class="skill-row-name">Data Entry</span>
+              <div class="skill-row-track" aria-label="Proficiency: Expert">
+                <div class="skill-row-fill" style="--level: 97%"></div>
+              </div>
+              <span class="skill-row-tag">Expert</span>
+            </li>
+            <li class="skill-row" role="listitem">
+              <span class="skill-row-name">File Backup</span>
+              <div class="skill-row-track" aria-label="Proficiency: Advanced">
+                <div class="skill-row-fill" style="--level: 88%"></div>
+              </div>
+              <span class="skill-row-tag">Advanced</span>
+            </li>
+            <li class="skill-row" role="listitem">
+              <span class="skill-row-name">IT Troubleshooting</span>
+              <div class="skill-row-track" aria-label="Proficiency: Advanced">
+                <div class="skill-row-fill" style="--level: 82%"></div>
+              </div>
+              <span class="skill-row-tag">Advanced</span>
+            </li>
+          </ul>
+
+          <!-- Panel glow corner accents -->
+          <div class="sp-corner sp-corner-tl" aria-hidden="true"></div>
+          <div class="sp-corner sp-corner-br" aria-hidden="true"></div>
+        </div>
+
+        <!-- Soft Skills Panel -->
+        <div class="skills-panel reveal" data-panel="soft">
+          <div class="skills-panel-header">
+            <div class="skills-panel-icon skills-panel-icon-soft" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div>
+              <h3 class="skills-panel-title skills-panel-title-soft">Soft Skills</h3>
+              <span class="skills-panel-sub">Interpersonal &amp; mindset</span>
+            </div>
+            <span class="skills-panel-count skills-panel-count-soft">06</span>
+          </div>
+
+          <div class="skills-panel-divider" aria-hidden="true">
+            <div class="spd-line spd-line-soft"></div>
+            <div class="spd-scan spd-scan-soft"></div>
+          </div>
+
+          <!-- Soft skills as large hexagonal/badge cards -->
+          <ul class="skills-soft-list" role="list" aria-label="Soft skills">
+            <li class="soft-skill-card" role="listitem">
+              <div class="ssc-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <span class="ssc-name">Time Management</span>
+              <div class="ssc-dots" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+            </li>
+            <li class="soft-skill-card" role="listitem">
+              <div class="ssc-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+              </div>
+              <span class="ssc-name">Flexibility</span>
+              <div class="ssc-dots" aria-hidden="true"><span></span><span></span><span></span><span></span><span class="ssc-dot-empty"></span></div>
+            </li>
+            <li class="soft-skill-card" role="listitem">
+              <div class="ssc-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <span class="ssc-name">Teamwork</span>
+              <div class="ssc-dots" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+            </li>
+            <li class="soft-skill-card" role="listitem">
+              <div class="ssc-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+              </div>
+              <span class="ssc-name">Fast Learner</span>
+              <div class="ssc-dots" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+            </li>
+            <li class="soft-skill-card" role="listitem">
+              <div class="ssc-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <span class="ssc-name">Creativity</span>
+              <div class="ssc-dots" aria-hidden="true"><span></span><span></span><span></span><span></span><span class="ssc-dot-empty"></span></div>
+            </li>
+            <li class="soft-skill-card" role="listitem">
+              <div class="ssc-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+              </div>
+              <span class="ssc-name">General Management</span>
+              <div class="ssc-dots" aria-hidden="true"><span></span><span></span><span></span><span class="ssc-dot-empty"></span><span class="ssc-dot-empty"></span></div>
+            </li>
+          </ul>
+
+          <div class="sp-corner sp-corner-tl sp-corner-soft-tl" aria-hidden="true"></div>
+          <div class="sp-corner sp-corner-br sp-corner-soft-br" aria-hidden="true"></div>
+        </div>
+
+      </div><!-- /.skills-premium-grid -->
+    </div>
+  </section>
+
+  <!-- ===================== MY CREATIONS ===================== -->
+  <section id="creations" class="section" aria-labelledby="creations-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">05 / Creations</span>
+        <h2 id="creations-heading" class="section-title">My Creations</h2>
+      </div>
+      <p class="creations-sub reveal">
+        A selection of projects developed across academic and professional contexts — each one a practical application of technical skills and a source of measurable growth.
+      </p>
+
+      <div class="creations-grid">
+
+        <!-- Card 1: VECTRACK Thesis -->
+        <article class="creation-card reveal" aria-label="VECTRACK thesis project">
+          <div class="creation-glitch-wrap">
+            <div class="creation-preview creation-preview-vectrack">
+              <div class="creation-preview-noise"></div>
+              <div class="creation-preview-scanlines"></div>
+              <!-- Status badge -->
+              <div class="creation-coming-badge">
+                <span class="creation-coming-icon" aria-hidden="true">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                </span>
+                <span>Thesis</span>
+              </div>
+              <!-- Decorative art: phone + bluetooth signal -->
+              <div class="creation-placeholder-art">
+                <div class="cpa-grid"></div>
+                <div class="cpa-vectrack">
+                  <div class="cpa-phone">
+                    <div class="cpa-phone-screen">
+                      <div class="cpa-phone-dot"></div>
+                      <div class="cpa-phone-line"></div>
+                      <div class="cpa-phone-line cpa-phone-line-short"></div>
+                      <div class="cpa-map-pin" aria-hidden="true">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="var(--accent)" stroke="none"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="cpa-bt-rings">
+                    <div class="cpa-bt-ring cpa-bt-r1"></div>
+                    <div class="cpa-bt-ring cpa-bt-r2"></div>
+                    <div class="cpa-bt-ring cpa-bt-r3"></div>
+                    <div class="cpa-bt-icon" aria-hidden="true">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6.5 6.5 17.5 17.5 12 23 12 1 17.5 6.5 6.5 17.5"/></svg>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="creation-info">
+            <div class="creation-meta">
+              <span class="creation-tag">Android + Arduino</span>
+              <span class="creation-status status-thesis">BS Thesis</span>
+            </div>
+            <h3 class="creation-title">VECTRACK</h3>
+            <p class="creation-desc">A capstone thesis project — a Bluetooth-enabled vehicle tracking and security application for Android, interfacing with an Arduino-based hardware module. Developed for Earl's Car Rental as a functional, real-world deployment. Provided deep exposure to hardware-software integration and embedded systems.</p>
+            <div class="creation-stack">
+              <span class="stack-pill">Android</span>
+              <span class="stack-pill">Java</span>
+              <span class="stack-pill">Arduino</span>
+              <span class="stack-pill">Bluetooth</span>
+              <span class="stack-pill">GPS</span>
+            </div>
+            <div class="creation-actions">
+              <span class="creation-btn creation-btn-disabled" aria-label="No live link available">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                Private Repo
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2: Portfolio Website -->
+        <article class="creation-card reveal" aria-label="Portfolio website project">
+          <div class="creation-glitch-wrap">
+            <div class="creation-preview creation-preview-portfolio">
+              <div class="creation-preview-noise"></div>
+              <div class="creation-preview-scanlines"></div>
+              <!-- Status badge -->
+              <div class="creation-coming-badge creation-coming-badge-live">
+                <span class="creation-live-dot" aria-hidden="true"></span>
+                <span>Live</span>
+              </div>
+              <!-- Decorative art: browser window mockup -->
+              <div class="creation-placeholder-art">
+                <div class="cpa-grid"></div>
+                <div class="cpa-browser">
+                  <div class="cpa-browser-bar">
+                    <span class="cpa-bdot cpa-bd1"></span>
+                    <span class="cpa-bdot cpa-bd2"></span>
+                    <span class="cpa-bdot cpa-bd3"></span>
+                    <span class="cpa-browser-url">pdeybdeyb-ux.github.io</span>
+                  </div>
+                  <div class="cpa-browser-body">
+                    <div class="cpa-brow">
+                      <div class="cpa-brow-bar"></div>
+                    </div>
+                    <div class="cpa-bcols">
+                      <div class="cpa-bcol-side">
+                        <div class="cpa-bline"></div>
+                        <div class="cpa-bline"></div>
+                        <div class="cpa-bline cpa-bline-short"></div>
+                      </div>
+                      <div class="cpa-bcol-main">
+                        <div class="cpa-bblock cpa-bblock-tall"></div>
+                        <div class="cpa-bblock"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="creation-info">
+            <div class="creation-meta">
+              <span class="creation-tag">Portfolio</span>
+              <span class="creation-status status-live">Live</span>
+            </div>
+            <h3 class="creation-title">DCP Portfolio</h3>
+            <p class="creation-desc">A fully custom portfolio site built from scratch — including all animations, glitch effects, and layout design. Serves as both a professional showcase and a demonstration of front-end capability across HTML, CSS, and JavaScript.</p>
+            <div class="creation-stack">
+              <span class="stack-pill">HTML</span>
+              <span class="stack-pill">CSS</span>
+              <span class="stack-pill">JavaScript</span>
+              <span class="stack-pill">GitHub Pages</span>
+            </div>
+            <div class="creation-actions">
+              <a href="https://pdeybdeyb-ux.github.io/" target="_blank" rel="noopener noreferrer" class="creation-btn creation-btn-primary">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                View Live Site
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT / FOOTER ===================== -->
+  <section id="contact" class="section contact-premium" aria-labelledby="contact-heading">
+    <div class="section-glitch-scan" aria-hidden="true"></div>
+
+    <!-- Background decoration -->
+    <div class="contact-bg-grid" aria-hidden="true"></div>
+    <div class="contact-bg-orb contact-bg-orb-1" aria-hidden="true"></div>
+    <div class="contact-bg-orb contact-bg-orb-2" aria-hidden="true"></div>
+
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" data-text="06 / Contact">06 / Contact</span>
+        <h2 id="contact-heading" class="section-title">Get In Touch</h2>
+      </div>
+
+      <!-- Centered intro text -->
+      <p class="contact-premium-sub reveal">
+        Available for full-time roles, project-based engagements, and technical collaborations. Responses within 24 hours — reach out through any of the channels below.
+      </p>
+
+      <!-- Premium contact hub: terminal status + 3 channel cards -->
+      <div class="contact-premium-layout">
+
+        <!-- Terminal status block (left) -->
+        <div class="contact-terminal-block reveal">
+          <!-- Corner brackets -->
+          <div class="ctb-corner ctb-tl" aria-hidden="true"></div>
+          <div class="ctb-corner ctb-tr" aria-hidden="true"></div>
+          <div class="ctb-corner ctb-bl" aria-hidden="true"></div>
+          <div class="ctb-corner ctb-br" aria-hidden="true"></div>
+
+          <!-- Scanlines + noise -->
+          <div class="ctb-scanlines" aria-hidden="true"></div>
+
+          <!-- Terminal top bar -->
+          <div class="ctb-bar" aria-hidden="true">
+            <span class="ctb-dot ctb-r"></span>
+            <span class="ctb-dot ctb-y"></span>
+            <span class="ctb-dot ctb-g"></span>
+            <span class="ctb-title">connection_status.log</span>
+          </div>
+
+          <!-- Terminal body -->
+          <div class="ctb-body">
+            <div class="ctb-line">
+              <span class="ctb-prompt">›</span>
+              <span class="ctb-cmd">ping dave<span class="ctb-cursor" aria-hidden="true">_</span></span>
+            </div>
+            <div class="ctb-line ctb-gap">
+              <span class="ctb-key ctb-green">STATUS</span>
+              <span class="ctb-val">OPEN_FOR_HIRE</span>
+            </div>
+            <div class="ctb-line">
+              <span class="ctb-key ctb-green">RESPONSE</span>
+              <span class="ctb-val">&lt; 24 hours</span>
+            </div>
+            <div class="ctb-line">
+              <span class="ctb-key ctb-cyan">REMOTE</span>
+              <span class="ctb-val">available</span>
+            </div>
+            <div class="ctb-line">
+              <span class="ctb-key ctb-cyan">COLLAB</span>
+              <span class="ctb-val">welcome</span>
+            </div>
+            <div class="ctb-line ctb-gap ctb-muted">
+              <span>// select a channel to connect</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Channel cards (right stack) -->
+        <div class="contact-channels">
+
+          <!-- Email -->
+          <a href="mailto:pdeybdeyb@gmail.com" class="contact-channel-card reveal" aria-label="Send email to pdeybdeyb@gmail.com">
+            <!-- Top accent line -->
+            <div class="ccc-accent ccc-accent-email" aria-hidden="true"></div>
+
+            <div class="ccc-inner">
+              <div class="ccc-icon-wrap ccc-icon-email" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </div>
+              <div class="ccc-text">
+                <span class="ccc-channel-label">Email</span>
+                <span class="ccc-channel-value">pdeybdeyb@gmail.com</span>
+                <span class="ccc-channel-hint">Click to open mail client</span>
+              </div>
+              <div class="ccc-arrow" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </div>
+            </div>
+
+            <!-- Glitch corner accents -->
+            <div class="ccc-corner ccc-tl" aria-hidden="true"></div>
+            <div class="ccc-corner ccc-br" aria-hidden="true"></div>
+          </a>
+
+          <!-- Phone -->
+          <a href="tel:+639611964211" class="contact-channel-card reveal" aria-label="Call +63 961 196 4211">
+            <div class="ccc-accent ccc-accent-phone" aria-hidden="true"></div>
+
+            <div class="ccc-inner">
+              <div class="ccc-icon-wrap ccc-icon-phone" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12 19.79 19.79 0 0 1 1.08 3.4 2 2 0 0 1 3.05 1.22h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L7.09 9.08a16 16 0 0 0 5.83 5.83l1.22-1.22a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7a2 2 0 0 1 1.72 2.02z"/></svg>
+              </div>
+              <div class="ccc-text">
+                <span class="ccc-channel-label">Phone</span>
+                <span class="ccc-channel-value">+63 961 196 4211</span>
+                <span class="ccc-channel-hint">Click to call</span>
+              </div>
+              <div class="ccc-arrow" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </div>
+            </div>
+
+            <div class="ccc-corner ccc-tl" aria-hidden="true"></div>
+            <div class="ccc-corner ccc-br" aria-hidden="true"></div>
+          </a>
+
+          <!-- GitHub -->
+          <a href="https://github.com/pdeybdeyb" target="_blank" rel="noopener noreferrer" class="contact-channel-card reveal" aria-label="Visit GitHub profile">
+            <div class="ccc-accent ccc-accent-github" aria-hidden="true"></div>
+
+            <div class="ccc-inner">
+              <div class="ccc-icon-wrap ccc-icon-github" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </div>
+              <div class="ccc-text">
+                <span class="ccc-channel-label">GitHub</span>
+                <span class="ccc-channel-value">github.com/pdeybdeyb</span>
+                <span class="ccc-channel-hint">View repositories &amp; projects</span>
+              </div>
+              <div class="ccc-arrow" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </div>
+            </div>
+
+            <div class="ccc-corner ccc-tl" aria-hidden="true"></div>
+            <div class="ccc-corner ccc-br" aria-hidden="true"></div>
+          </a>
+
+        </div><!-- /.contact-channels -->
+      </div><!-- /.contact-premium-layout -->
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER BAR ===================== -->
+  <footer class="footer-bar" role="contentinfo">
+    <div class="container footer-inner">
+      <p class="footer-copy">© <span id="year"></span> Dave Cordova Pornel. Crafted with care.</p>
+      <a href="#hero" class="footer-back" aria-label="Back to top">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
+        Back to top
+      </a>
+    </div>
+  </footer>
+
+  <script src="source/script.js"></script>
+</body>
+</html>
